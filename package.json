@@ -1,0 +1,28 @@
+{
+  "name": "challenge-4-personal",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "adk:web": "npx @google/adk-devtools web src/agents",
+    "start": "node src/server.cjs",
+    "deploy": "gcloud run deploy assistant-agent --source . --region=us-central1 --allow-unauthenticated"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/adk": "^0.2.3",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "firebase-admin": "^13.6.0",
+    "google-auth-library": "^10.5.0"
+  },
+  "devDependencies": {
+    "@google/adk-devtools": "^0.2.3",
+    "patch-package": "^8.0.1"
+  }
+}

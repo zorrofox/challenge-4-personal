@@ -1,0 +1,15 @@
+npm-debug.log
+.git
+.vscode
+.gemini
+.env.local
+.env
+tmp
+*.session.json
+src/agents/*.session.json
+README.md
+task.md
+walkthrough.md
+implementation_plan.md
+registration_guide.md
+brain
